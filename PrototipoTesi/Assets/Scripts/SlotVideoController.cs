@@ -4,7 +4,7 @@ using UnityEngine.Video;
 /// <summary>
 /// Manages the video playback associated with a sign slot and retrieves the corresponding Sign from the SignManager.
 /// </summary>
-public class SignSlotVideo : MonoBehaviour
+public class SlotVideoController : MonoBehaviour
 {
     [SerializeField] private string signName;
     [SerializeField] private SignManager signManager;

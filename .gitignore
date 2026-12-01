@@ -16,7 +16,7 @@
 *.log
 
 #imported assets
-/Assets/ImportedAssets
+/PrototipoTesi/Assets/ImportedAssets
 
 # Memory Profiler generated files
 # MemoryCaptures can get excessive in size

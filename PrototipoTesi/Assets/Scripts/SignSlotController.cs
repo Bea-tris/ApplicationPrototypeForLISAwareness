@@ -11,7 +11,7 @@ public class SignSlotController : MonoBehaviour, ISelectHandler, IDeselectHandle
     [SerializeField] private HologramController hologramController;
     [SerializeField] private TabletController tabletController;
     private Button slotButton;
-    private SignSlotVideo signSlotVideo;
+    private SlotVideoController signSlotVideo;
     private GameObject videoContainer;
     private TMPro.TMP_Text translationText;
 
@@ -19,7 +19,7 @@ public class SignSlotController : MonoBehaviour, ISelectHandler, IDeselectHandle
     void Awake()
     {
         slotButton = GetComponent<Button>();
-        signSlotVideo = GetComponentInChildren<SignSlotVideo>(true); //sees also inactive objects
+        signSlotVideo = GetComponentInChildren<SlotVideoController>(true); //sees also inactive objects
 
         translationText = GetComponentsInChildren<TMPro.TMP_Text>(true).FirstOrDefault(text => text.name == "TranslationText");
 

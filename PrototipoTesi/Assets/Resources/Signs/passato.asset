@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fd4463221b6bac645a5c0759eab740fb, type: 3}
   m_Name: passato
   m_EditorClassIdentifier: Assembly-CSharp::SignData
-  signID: 
-  videoClip: {fileID: 0}
-  translation: 
+  signID: passato
+  videoClip: {fileID: 32900000, guid: ef91625599b37e340a3475741bbe3e2a, type: 3}
+  translation: passato

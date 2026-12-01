@@ -7,7 +7,7 @@ using System.Collections;
 /// Manages player interaction with an NPC.
 /// Handles conversation start and end, player control restrictions, camera focusing and NPC rotation towards the player.
 /// </summary>
-public class NPCInteraction : MonoBehaviour
+public class NPCInteractionController : MonoBehaviour
 {
     [SerializeField] private TMP_Text interactionPromptText;
     [SerializeField] private Transform player;
