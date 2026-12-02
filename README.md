@@ -10,7 +10,7 @@ The prototype was developed following Human-Centred Design (HCD) approach, consi
 ## Repository Contents
 The repository includes: 
 - **Unity Project**: the complete Unity project, including source code, assets and project settings. 
-- **Demo**: A video demonstration of the prototype. 
+- **Demo**: A video demonstration of the prototype, that can be found [here](https://drive.google.com/file/d/17UehTAAaHE8gySqsWWKxnK4IAR5Nl833/view?usp=sharing). 
 - **README**: This document with information about the project and its contents. 
 
 ## Gameplay Features 
@@ -51,7 +51,7 @@ A keyboard is also used for entering text when recording hypotheses.
 ### Installation 
 1. Clone or download this repository
 2. Open Unity Hub
-3. Select **Add** and choose the downloaded project folder. 
+3. Select **Add** and choose the downloaded project folder `PrototipoTesi`. 
 4. Open the project using Unity Editor **6000.6.7f1**. 
 5. Once the project has finished importing, open the scene. 
 6. Press Play in the Unity Editor to run the prototype. 
@@ -117,4 +117,4 @@ The following assets used in this prototype were obtained from the Unity Asset S
 
 All third-party assets are subject to the respective creators' licenses and terms of use.
 
-This project was developed as part of a thesis project.
+This prototype was developed as part of a thesis project.

@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fd4463221b6bac645a5c0759eab740fb, type: 3}
   m_Name: ciao
   m_EditorClassIdentifier: Assembly-CSharp::SignData
-  signID: 1
+  signID: ciao
   videoClip: {fileID: 32900000, guid: 6ce241cad77cfb84cbc17af70d5dc29d, type: 3}
   translation: ciao
