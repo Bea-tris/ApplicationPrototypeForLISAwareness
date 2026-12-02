@@ -1,4 +1,4 @@
-# Appplication Prototype for Italian Sign Language (LIS) Awareness
+# Application Prototype for Italian Sign Language (LIS) Awareness
 
 ## Overview
 This repository contains the vertical prototype developed as part of a thesis project exploring the use of video games to raise awareness of Italian Sign Language (LIS) among young hearing adults. 
